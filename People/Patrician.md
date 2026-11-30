@@ -33,6 +33,8 @@ Patrician’s statements, quoted as his own account. Times are Melbourne time.
 
 - **On a collection Patrician calls John, and [[MiFella]] (19 Nov 2026, 12:54pm AEDT):** “If you're new to gay nft and don't know John, this might seem inexplicable to you, but I'm telling you, go look through the collection, really look. It really is up there close to MiFella for nailing something very specific culturally. Parker Ito wears one for a reason.” https://x.com/SAlgotrader/status/2123233423363879345 See [[Parker Ito]].
 
+- **On a drawing posted by @im_jonooo (30 Nov 2026, 12:51am AEDT):** “I think this is one of the concept sketches for DriFella 3? I could be wrong though.” https://x.com/SAlgotrader/status/2127037750767419624 The original post (29 Nov 2026, 1:11pm AEDT) called it “presumably early Drifella work by @bis__cut”: https://x.com/im_jonooo/status/2126861477239828867 Both readings are recorded as tentative. See [[Drifella]].
+
 Other public posts link his name to the same works:
 - A post by [[goob]] (@glorp_goob, 18 Oct 2026, 1:25am AEDT) credits “PiFella 2 Parasite Chamber by @SAlgotrader” (https://x.com/glorp_goob/status/2111463699592397094).
 - A [[goob]] (@glorp_goob) showcase (22 Oct 2026, 8:25pm AEDT) lists “Yeche Lunch - @SAlgotrader @1_2_sl333p” (https://x.com/glorp_goob/status/2113200007264235759).
@@ -48,3 +50,4 @@ Sources:
 - [@SAlgotrader, 10 Nov 2026 7:57am AEDT](https://x.com/SAlgotrader/status/2119897076225999134)
 - [@SAlgotrader, 13 Nov 2026 10:00am AEDT](https://x.com/SAlgotrader/status/2121015244227027176)
 - [@SAlgotrader, 19 Nov 2026 12:54pm AEDT](https://x.com/SAlgotrader/status/2123233423363879345)
+- [@SAlgotrader, 30 Nov 2026 12:51am AEDT](https://x.com/SAlgotrader/status/2127037750767419624)

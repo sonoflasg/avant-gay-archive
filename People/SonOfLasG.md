@@ -41,8 +41,12 @@ The repository README says the archive "started as one person's Obsidian vault".
 
 The public repository (first commit 5 Jul 2026) and site are https://github.com/sonoflasg/avant-gay-archive and https://avantgay.sonoflasg.com/. He is the repository's maintainer. Contributions follow CONTRIBUTING.md and AGENTS.md.
 
+
+On 26 Nov 2026, 3:35pm AEDT, he posted that he was “opening the Avant Gay Archive to anyone who wants to read it,” with the site at https://avantgay.sonoflasg.com/, and wrote that every view in it is “sourced, attributed, and kept side by side when people disagree.” The thread covers where the archive came from, how to read the graph, how to contribute (including tagging a public post), house rules, and where the work is going: https://x.com/Sonoflasg/status/2125810564823924821 The same day he posted that the archive “got its own address”: https://x.com/Sonoflasg/status/2125819276171079722 The launch post also credits the [[Automat Avant-Gay paper]] and thanks [[Giannis Sourdis]] and Mike. This note records only the public thread.
+
 ### Revisions
 - 19/11/2026 · SonOfLasG: Site address changed from https://sonoflasg.github.io/avant-gay-archive/ to https://avantgay.sonoflasg.com/. The old address now redirects (HTTP 301) to the new one: https://avantgay.sonoflasg.com/
+- 30/11/2026 · SonOfLasG: Recorded the 26 Nov public launch thread and the same-day site-address post.
 
 Sources:
 - [Automat, "Avant-Gay," 9 Nov 2026](https://automat.art/research/avant-gay/)
@@ -54,3 +58,5 @@ Sources:
 - [@Sonoflasg, 18 Sep 2025 3:14pm AEST](https://x.com/Sonoflasg/status/1968544016414458109)
 - [@Sonoflasg, 4 May 2026 9:38am AEST](https://x.com/Sonoflasg/status/2051083913343521094)
 - [Avant Gay archive repository (README)](https://github.com/sonoflasg/avant-gay-archive)
+- [@Sonoflasg, archive launch, 26 Nov 2026 3:35pm AEDT](https://x.com/Sonoflasg/status/2125810564823924821)
+- [@Sonoflasg, site address, 26 Nov 2026](https://x.com/Sonoflasg/status/2125819276171079722)

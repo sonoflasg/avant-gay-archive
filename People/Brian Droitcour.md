@@ -19,6 +19,11 @@ Published writing in this archive: [[Seams and Synthesis]] (Le Random, 2 Feb 202
 
 [[After the Art World]] (Outland, Dec 2025 – Feb 2026); [[Artmaxxing The New Bad Image]] (Right Click Save, 4 May 2026); "Four Questions for Net Art History" (Outland, 11 Jun 2026), which names "the avant-gay NFT milieu"; a Right Click Save forum post on trading cards (Aug 2026); and "Coding a New Gift Economy" (Outland, 10 Nov 2026). See [[Press coverage]]. Right Click Save's author note calls him "the director of Outland, a nonprofit supporting initiatives in publishing and education about digital art."
 
+
+### Public posts (added 30/11/2026)
+
+On 29 Nov 2026, 12:46pm AEDT, Droitcour posted photographs under the heading “Evil Biscuit & Parker Ito: Mint Condition.” https://x.com/briandroitcour/status/2126855395243413712 See [[Mint Condition]].
+
 Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/avant-gay/#references)
 - [Brian Droitcour, “After the Art World, Part 1,” Outland, 23 Dec 2025](https://outlandart.substack.com/p/after-the-art-world-part-1)
 - [Brian Droitcour, “After the Art World, Part 2,” Outland, 3 Feb 2026](https://outlandart.substack.com/p/after-the-art-world-part-2)
@@ -26,3 +31,4 @@ Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/ava
 - [Brian Droitcour, “Trading Card Aesthetics,” Right Click Save forum, Aug 2026](https://www.rightclicksave.com/post/44/trading-card-aesthetics)
 - [Brian Droitcour, “Coding a New Gift Economy,” Outland, 10 Nov 2026](https://outlandart.substack.com/p/coding-a-new-gift-economy)
 - [Brian Droitcour, “Four Questions for Net Art History,” Outland, 11 Jun 2026](https://outlandart.substack.com/p/four-questions-for-net-art-history)
+- [@briandroitcour, 29 Nov 2026 12:46pm AEDT](https://x.com/briandroitcour/status/2126855395243413712)

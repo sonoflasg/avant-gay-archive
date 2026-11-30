@@ -13,4 +13,10 @@ Compiled by SonOfLasG from public Automat and X posts.
 
 [[Automat]] · [[Automat Avant-Gay paper]]
 
+
+### Public posts (added 30/11/2026)
+
+On 28 Nov 2026, 11:24pm AEDT, Sourdis replied to [[sssluke]]’s post of what sssluke called “The first two Drifella cards by Evil Biscuit ever made”: “There are more but they are affixed on a large artwork. crucidrifella with bloody margielas, 2024.” https://x.com/Greekdx/status/2126653388570144833 See [[crucidrifella with bloody margielas]] and [[Haircuts]].
+
 Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/avant-gay/)
+- [@Greekdx, 28 Nov 2026 11:24pm AEDT](https://x.com/Greekdx/status/2126653388570144833)

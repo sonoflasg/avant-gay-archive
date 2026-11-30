@@ -46,8 +46,16 @@ See also [[Drilady]], [[111k]], and [[Remilia]].
 - **Wallpaper\*, 15 Oct 2026:** at Rose Easton during Frieze London, Ito's world is "part mechanical, part craft."
 - More in [[Press coverage]].
 
+
+### Public posts, late Nov 2026 (added 30/11/2026)
+
+On 17 Nov 2026, 5:02am AEDT, during the [[111k]] mint, Ito wrote that 111k was “just the first phase of several collaborative projects @bis__cut and I are working on. Next we do a show in NYC with @nguyenwahed, followed by a presentation at Basel zero 10”: https://x.com/CreamyDreamy/status/2122389777781830024 The New York show opened as [[Mint Condition]] on 28 Nov 2026; the card edition is [[Divination Machina X]]. On 24 Nov 2026, 8:59pm AEDT, he posted “New YOrk people. nov. 28. this saturday.”: https://x.com/CreamyDreamy/status/2125167342057357766 The same evening (10:50pm AEDT) he wrote “I dunno some kind of NFC chip tech”: https://x.com/CreamyDreamy/status/2125195327506440218
+
 Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/avant-gay/)
 - [Hannah Vanek, “In Conversation With Parker Ito,” OpenSea, 1 Dec 2025](https://opensea.io/blog/articles/in-conversation-with-parker-ito)
 - [Brian Droitcour, “After the Art World, Part 2,” Outland, 3 Feb 2026](https://outlandart.substack.com/p/after-the-art-world-part-2)
 - [Alex Estorick, “Parker Ito on the Dumb Truth of Contemporary Art,” Right Click Save, 12 Oct 2026](https://www.rightclicksave.com/article/parker-ito-on-the-dumb-truth-of-contemporary-art)
 - [Hannah Silver, Frieze London 2026 live updates, Wallpaper*, 15 Oct 2026](https://www.wallpaper.com/art/live/frieze-london-2026-live-updates-from-the-wallpaper-team)
+- [Ito, 17 Nov 2026 5:02am AEDT](https://x.com/CreamyDreamy/status/2122389777781830024)
+- [Ito, 24 Nov 2026 8:59pm AEDT](https://x.com/CreamyDreamy/status/2125167342057357766)
+- [Ito, NFC, 24 Nov 2026 10:50pm AEDT](https://x.com/CreamyDreamy/status/2125195327506440218)

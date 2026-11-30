@@ -51,6 +51,13 @@ Compiled by SonOfLasG from the paper’s References.
 - **Spike #87, Spring 2026:** Spike sold "Evil Biscuit, »Spike TCG«, 2026," "91 acetone-washed, reprinted, holofoil trading cards, designed on the occasion of" the issue.
 - More short items in [[Press coverage]].
 
+
+### Public posts, late Nov 2026 (added 30/11/2026)
+
+On 28 Nov 2026, the two-person show [[Mint Condition]] opened at Nguyen Wahed, New York, pairing Biscuit with [[Parker Ito]], with [[Divination Machina X]] available there and announced for Zero 10 at Art Basel Miami Beach. Biscuit’s own announcements and thread are recorded in those notes, including that “111k crated paintings as well as printed comics, cards, packs and old drawings” were on view through 9 Jan 2027.
+
+On opening day, collector [[sssluke]] posted photographs he called “The first two Drifella cards by Evil Biscuit ever made,” collected by [[Varrock]] and @simulat_. [[Giannis Sourdis]] replied that further cards “are affixed on a large artwork. crucidrifella with bloody margielas, 2024.” Both statements are kept side by side in [[crucidrifella with bloody margielas]] and [[Haircuts]].
+
 Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/avant-gay/#references)
 - [Brian Droitcour, “After the Art World, Part 1,” Outland, 23 Dec 2025](https://outlandart.substack.com/p/after-the-art-world-part-1)
 - [Brian Droitcour, “After the Art World, Part 2,” Outland, 3 Feb 2026](https://outlandart.substack.com/p/after-the-art-world-part-2)
@@ -59,3 +66,6 @@ Sources: [Automat, “Avant-Gay,” 9 Nov 2026](https://automat.art/research/ava
 - [Katie Chiou, “IN CONVERSATION WITH: Jared Madere,” Archetype, 14 May 2024](https://www.archetype.fund/media/in-conversation-with-jared-madere)
 - [Dennis Koch, “The Pack Is the Painting,” Bitcoin Magazine, 18 Aug 2026](https://bitcoinmagazine.com/culture/the-pack-is-the-painting-evil-biscuit-and-the-schizocollage-movement-come-to-hong-kong)
 - [Spike, “Evil Biscuit, »Spike TCG«, 2026” (shop page)](https://spikeartmagazine.com/shop/evil-biscuit-spike-trading-cards-2026)
+- [Biscuit, Divination Machina X, 28 Nov 2026 9:20am AEDT](https://x.com/bis__cut/status/2126441111501623524)
+- [sssluke, 28 Nov 2026 11:18pm AEDT](https://x.com/sssluke1/status/2126651859654070736)
+- [Giannis Sourdis, 28 Nov 2026 11:24pm AEDT](https://x.com/Greekdx/status/2126653388570144833)
